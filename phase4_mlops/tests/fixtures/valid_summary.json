@@ -1,0 +1,14 @@
+{
+  "key_findings": [
+    {
+      "finding": "The summary covers the ten supplied records.",
+      "evidence_fields": [
+        "record_count"
+      ]
+    }
+  ],
+  "evidence_fields": [
+    "record_count"
+  ],
+  "recommended_action": "Review this small sample alongside the full dataset before making decisions."
+}

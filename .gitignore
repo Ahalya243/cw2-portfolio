@@ -1,0 +1,17 @@
+.venv/
+.venv311/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.log
+run*.txt
+producer.log
+*.env
+.env
+local.settings.json
+phase2_streaming/producer.log
+phase4_mlops/safety_cases.local.json
+phase4_mlops/outputs/
+data/
+screenshots/

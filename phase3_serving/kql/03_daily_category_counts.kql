@@ -1,0 +1,5 @@
+SilverSales
+| where isnotnull(event_timestamp)
+| summarize record_count = count()
+    by day = bin(todatetime(event_timestamp), 1d), category
+| order by day asc, category asc

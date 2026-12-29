@@ -1,0 +1,4 @@
+SilverSales
+| where summary_context has_any ("Samsung", "Apple", "Sony")
+| project product_id, category, ProductBrand, summary_context, summary_context_is_generated
+| take 100

@@ -1,0 +1,11 @@
+SilverSales
+| where isnotnull(primary_metric) and isnotnull(secondary_metric)
+| summarize
+    p95_price = percentile(todouble(primary_metric), 95),
+    mean_satisfaction = avg(todouble(secondary_metric))
+    by category
+| project
+    category,
+    p95_price_dataset_currency = p95_price,
+    mean_satisfaction_out_of_5 = mean_satisfaction
+| order by category asc
