@@ -30,7 +30,7 @@
 5. Run the scripts in each `phaseX_` folder in order.
 
 ## 4. Video demonstration
-[link to the 2 to 3 minute video, added at the end]
+["https://drive.google.com/file/d/19JIcDQNGJoUAFSTZLGiLC4VFhaH26hFo/view?usp=sharing"]
 
 ## 5. Phase 2 Function logic tests
 From the project root, activate the Python 3.11 environment and run:
