@@ -36,6 +36,8 @@ SYSTEM_PROMPT = (
     "and evidence_fields), evidence_fields, and recommended_action. "
     "Recommended actions must be cautious and must not claim unsupported "
     "business outcomes."
+    "Return between 1 and 5 key_findings. Never return more than 5."
+    "Do not add a currency symbol or name. The source does not specify a currency."
 )
 SCHEMA_PATH = Path(__file__).with_name("summary.schema.json")
 
